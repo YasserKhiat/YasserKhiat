@@ -14,6 +14,7 @@ Based in Morocco · Open to junior software engineering, backend and cloud/DevOp
 
 | Project | What it demonstrates | Technologies |
 | --- | --- | --- |
+| **[OpsLedger](https://github.com/YasserKhiat/opsledger)** | Incident lifecycle, transactional audit history, derived service health and tested HTTP API | Node.js, TypeScript, SQLite, Docker, GitHub Actions |
 | **[Restaurant ERP](https://github.com/YasserKhiat/erp-backend)** | Multi-domain restaurant operations, role-aware REST APIs, data migrations and internal events | NestJS, TypeScript, PostgreSQL, Prisma, Docker |
 | **[ERP customer portal](https://github.com/YasserKhiat/erp-front-end-client)** | Customer-facing order and reservation workflows, typed API integration and responsive UI | React, TypeScript, Vite, React Query |
 | **[ERP staff back office](https://github.com/YasserKhiat/erp-frontend-backoffice)** | Operational dashboards, inventory, finance and staff workflows; role-aware navigation | React, TypeScript, Recharts, Zustand |
