@@ -17,6 +17,8 @@ Based in Morocco · Open to junior software engineering, backend, full-stack and
 | **[LedgerBridge](https://github.com/YasserKhiat/ledgerbridge)** | Double-entry postings, transaction isolation, immutable reversal, reconciliation, leased transactional outbox | Java, Spring Boot, PostgreSQL, Flyway |
 | **[ServiceAtlas](https://github.com/YasserKhiat/service-atlas)** | Developer portal, graph algorithms, dependency exposure, versioned catalog and readiness reporting | TypeScript, Node.js, SQLite, Docker |
 | **[ReleasePilot](https://github.com/YasserKhiat/releasepilot)** | Canary policy simulator, independent approvals, idempotent commands, audit evidence and rollback | Python, SQLite, Docker, Chromium |
+| **[SearchGrid](https://github.com/YasserKhiat/searchgrid)** | Scoped knowledge retrieval, relevance ranking, transactionally maintained indexes and audit evidence | TypeScript, Node.js, SQLite FTS5, Docker |
+| **[AccessWeave](https://github.com/YasserKhiat/accessweave)** | Role inheritance, explainable authorization decisions, policy-version change analysis and access-widening gate | Go (learning reference), REST, GitHub Actions |
 
 ## Complementary engineering projects
 
@@ -28,7 +30,7 @@ Based in Morocco · Open to junior software engineering, backend, full-stack and
 
 The independent reference projects are AI-assisted and designed for study, reproducible local evaluation and discussion of engineering trade-offs. Their READMEs document architecture, commands, automated tests and limits. The restaurant ERP is a collaborative academic project; its component repositories have differing validation and maintenance status.
 
-[**Browse the complete engineering catalog →**](docs/engineering-roadmap.md) — sixteen independent reference projects, grouped by engineering discipline.
+[**Browse the complete engineering catalog →**](docs/engineering-roadmap.md) — eighteen independent reference projects, grouped by engineering discipline.
 
 ### Restaurant ERP — one system, three components
 

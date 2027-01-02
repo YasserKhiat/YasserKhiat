@@ -1,6 +1,6 @@
 # Engineering project catalog
 
-Sixteen independent, AI-assisted reference implementations for portfolio evaluation and technical discussion. Each is scoped to a working, reproducible engineering problem rather than a claim of production deployment. All examples use synthetic data. Follow each repository’s README for setup, tests, architecture, and limitations.
+Eighteen independent, AI-assisted reference implementations for portfolio evaluation and technical discussion. Each is scoped to a working, reproducible engineering problem rather than a claim of production deployment. All examples use synthetic data. Follow each repository’s README for setup, tests, architecture, and limitations.
 
 ## Flagship engineering systems
 
@@ -9,6 +9,8 @@ Sixteen independent, AI-assisted reference implementations for portfolio evaluat
 | [LedgerBridge](https://github.com/YasserKhiat/ledgerbridge) | Java / Spring Boot / PostgreSQL / Flyway | Double-entry SQL constraints, concurrent posting, reversals, reconciliation and recoverable worker leases |
 | [ServiceAtlas](https://github.com/YasserKhiat/service-atlas) | TypeScript / Node.js / SQLite / Docker | Dependency graph algorithms, optimistic catalog updates, risk reports and browser E2E |
 | [ReleasePilot](https://github.com/YasserKhiat/releasepilot) | Python / SQLite / Docker | Policy-gated release simulation, role-specific commands, recoverable retries, audit export and browser E2E |
+| [SearchGrid](https://github.com/YasserKhiat/searchgrid) | TypeScript / Node.js / SQLite FTS5 | Scoped full-text retrieval, BM25, optimistic index mutations and browser E2E |
+| [AccessWeave](https://github.com/YasserKhiat/accessweave) | Go / REST / CLI | RBAC inheritance, attribute comparisons, deterministic deny-overrides, concurrent evaluation and versioned decision diff |
 
 ## Backend & distributed systems
 
@@ -47,8 +49,9 @@ Sixteen independent, AI-assisted reference implementations for portfolio evaluat
 
 - Start with the README and its architecture diagram; run the documented commands and recorded CI checks.
 - Review failure paths, integration tests, and trade-offs rather than counting features or commits.
-- For TenantDesk, InsightBoard, FieldSync, ServiceAtlas and ReleasePilot, the GitHub Actions browser-evidence artifact contains actual screenshots generated in Chromium tests.
+- For TenantDesk, InsightBoard, FieldSync, ServiceAtlas, ReleasePilot and SearchGrid, the GitHub Actions browser-evidence artifact contains actual screenshots generated in Chromium tests.
 - Terraform tests use mocked AWS providers; the optional full TraceLab Compose stack and SignalStream MQTT broker are not independently verified. MeterWorks is a simulated billing ledger, not a payment system.
+- AccessWeave is a Go learning reference whose CI runs vet, race-enabled tests, executable examples and a policy-widening gate. SearchGrid uses shared BM25 corpus statistics and must not be treated as adversarial multi-tenant isolation.
 - The flagship systems include layered architecture and broader failure-path integration tests; the other systems remain deliberately compact implementations. LedgerBridge and ReleasePilot use simulation data only and do not connect to real payments or deployment systems. No live customer deployments, measured business outcomes or independent production security audits are claimed.
 
 ## Collaborative academic work
