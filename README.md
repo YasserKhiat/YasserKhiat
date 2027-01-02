@@ -1,28 +1,27 @@
 # Yasser Khiat
 
-**Full-stack software developer · Backend engineering · Cloud & DevOps**
+**Software Developer · Backend & Full-Stack · Cloud Engineering**
 
-I build business applications with a focus on clear APIs, reliable data models, maintainable interfaces and repeatable deployments. I hold a bachelor's degree and currently work in data operations while continuing to develop software engineering projects.
+I build applications and engineering tools for real business problems: reliable APIs, data quality, operational workflows and repeatable delivery. I have a bachelor's degree and professional experience in data operations and software development internships.
 
-Based in Morocco · Open to junior software engineering, backend and cloud/DevOps opportunities, including relocation.
+Based in Morocco · Open to junior software engineering, backend, full-stack and cloud/DevOps roles, including relocation.
 
 [**Portfolio**](https://yasserkhiat.vercel.app/) · [**LinkedIn**](https://www.linkedin.com/in/yasser-khiat-5042742b4/) · [**Email**](mailto:khiatyasser1@gmail.com)
 
 ---
 
-## Selected engineering work
+## Selected engineering projects
 
-| Project | What it demonstrates | Technologies |
+| Project | Engineering focus | Stack |
 | --- | --- | --- |
-| **[OpsLedger](https://github.com/YasserKhiat/opsledger)** | Incident lifecycle, transactional audit history, derived service health and tested HTTP API | Node.js, TypeScript, SQLite, Docker, GitHub Actions |
-| **[Restaurant ERP](https://github.com/YasserKhiat/erp-backend)** | Multi-domain restaurant operations, role-aware REST APIs, data migrations and internal events | NestJS, TypeScript, PostgreSQL, Prisma, Docker |
-| **[ERP customer portal](https://github.com/YasserKhiat/erp-front-end-client)** | Customer-facing order and reservation workflows, typed API integration and responsive UI | React, TypeScript, Vite, React Query |
-| **[ERP staff back office](https://github.com/YasserKhiat/erp-frontend-backoffice)** | Operational dashboards, inventory, finance and staff workflows; role-aware navigation | React, TypeScript, Recharts, Zustand |
-| **[Book Store](https://github.com/YasserKhiat/book-store)** | Full-stack catalog, ordering and authentication with a containerized application | React, Express, MongoDB, Nginx, Docker |
-| **[DevSecOps Lab](https://github.com/YasserKhiat/devsecops-lab)** | Security-scanning pipeline and security remediation exercises | Python, Flask, GitHub Actions, Docker, CodeQL, Bandit, Trivy |
-| **[Spring Commerce](https://github.com/YasserKhiat/e-commerce-poo)** | Layered Java application with server-rendered storefront and administration | Java, Spring Boot, Spring Security, JPA, MySQL |
+| **[OpsLedger](https://github.com/YasserKhiat/opsledger)** | Incident operations, transactional audit history, service health, tested REST API | TypeScript, Node.js, SQLite, Docker |
+| **[Data Contract Gate](https://github.com/YasserKhiat/data-contract-gate)** | Deterministic CSV data validation, versioned contracts, redacted reports and pipeline exit codes | TypeScript, Node.js, GitHub Actions |
+| **[RelayQueue](https://github.com/YasserKhiat/relayqueue)** | Durable webhook dispatch, transactional leases, idempotency, signed delivery, bounded retries and dead letters | TypeScript, Node.js, SQLite |
+| **[Restaurant ERP](https://github.com/YasserKhiat/erp-backend)** | Multi-domain business application with role-aware APIs, relational data, internal events and two React clients | NestJS, PostgreSQL, Prisma, React, Docker |
 
-### Inside the Restaurant ERP
+The independent reference projects are AI-assisted and designed for study, reproducible local evaluation and discussion of engineering trade-offs. Their READMEs document architecture, commands, automated tests and limits. The restaurant ERP is a collaborative academic project; its component repositories have differing validation and maintenance status.
+
+### Restaurant ERP — one system, three components
 
 ```mermaid
 flowchart LR
@@ -32,25 +31,23 @@ flowchart LR
     API --> D[Domain services]
     D --> DB[(PostgreSQL / Prisma)]
     D --> E[Internal events]
-    E --> N[Notifications and follow-up workflows]
 ```
 
-This is a multi-repository team project. The component READMEs explain how the services fit together; development and validation status is documented per repository.
+- [Backend API](https://github.com/YasserKhiat/erp-backend)
+- [Customer portal](https://github.com/YasserKhiat/erp-front-end-client)
+- [Staff dashboard](https://github.com/YasserKhiat/erp-frontend-backoffice)
 
 ## Technical toolkit
 
 | Area | Technologies |
 | --- | --- |
-| Languages | JavaScript, TypeScript, PHP, Python, Java, SQL |
+| Languages | JavaScript, TypeScript, PHP, Python, SQL; developing Java |
 | Backend | Node.js, NestJS, Express, Laravel, REST, authentication |
 | Frontend | React, Next.js, Tailwind CSS |
-| Data | PostgreSQL, MySQL, MongoDB, Prisma |
-| Delivery | Docker, Docker Compose, GitHub Actions, AWS, Linux |
-| Engineering practices | API contracts, testing, code review, CI, security scanning |
+| Data | PostgreSQL, MySQL, MongoDB, SQLite, Prisma |
+| Delivery | Docker, GitHub Actions, AWS, Linux |
+| Practices | API contracts, automated testing, code review, security-conscious configuration, reproducible builds |
 
-## Further work
+[Planned engineering projects](docs/engineering-roadmap.md) — ideas and acceptance criteria, not yet completed.
 
-- [Social Media App](https://github.com/YasserKhiat/SocialMediaApp) — earlier full-stack learning project.
-- [Alternate ERP back-office UI](https://github.com/YasserKhiat/erp-front-end) — separate React/TypeScript implementation.
-
-I value readable code, reproducible setups, honest project documentation and continuous improvement.
+I value readable code, repeatable setups, honest documentation and continuous improvement.
